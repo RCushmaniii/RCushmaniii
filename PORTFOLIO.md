@@ -5,21 +5,21 @@ portfolio_priority: 2
 portfolio_featured: true
 
 # === CARD DISPLAY ===
-title: "RCushmaniii"
-tagline: "Founder @ CushLabs.ai · Designing and shipping AI-assisted products with LLMs · Helping teams apply AI thoughtfully"
+title: "GitHub Profile"
+tagline: "The front page of Robert Cushman's GitHub: live projects, playable games and contact links"
 slug: "rcushmaniii"
 category: "AI Automation"
 tech_stack:
-  - "TODO: Add tech"
+  - "Markdown"
 status: "Production"
 
 # === DETAIL PAGE ===
-problem: "AI consulting and modern software development for SMBs. Production-ready chatbots, automation, and custom applications. Launching soon."
-solution: "Founder @ CushLabs.ai · Designing and shipping AI-assisted products with LLMs · Helping teams apply AI thoughtfully"
+problem: "Visitors to a GitHub profile need to see quickly what the work is and try it for themselves."
+solution: "A short profile page where nearly every project links to a live site, led by the CushLabs Games arcade."
 key_features:
-  - "TODO: Feature 1 with measurable impact"
-  - "TODO: Feature 2 explaining capability"
-  - "TODO: Feature 3 showing value"
+  - "Invitation to 18 free browser games at games.cushlabs.ai"
+  - "Six live projects, each with a link to its code"
+  - "Background and contact details in one place"
 
 # === LINKS ===
 demo_url: ""
@@ -52,5 +52,4 @@ health_status:
   db_backup: "-"
 ---
 
-<!-- TODO: Add 2-3 paragraphs describing this project -->
-<!-- Focus on the business value and what makes this project notable -->
+This repository holds the README shown on Robert Cushman's GitHub profile, plus the game covers it displays.
