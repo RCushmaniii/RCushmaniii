@@ -2,7 +2,7 @@
 
 I build AI assistants that answer calls and messages for small businesses, in English and Spanish, and I keep them running. Before CushLabs, I led 100+ technology projects as a Senior IT Manager at Praxair (now Linde), a Fortune 300 company with 26,000 employees in 42 countries.
 
-**[🎙️ Talk to my AI voice agent](https://voice.cushlabs.ai/?utm_source=github&utm_medium=profile)** · **[🚀 See the work](#ai-at-work)** · **[🛡️ How I keep AI honest](#how-i-build-ai-you-can-trust)** · **[✉️ Email me](mailto:info@cushlabs.ai)**
+**[🎙️ Talk to my AI voice agent](https://voice.cushlabs.ai/?utm_source=github&utm_medium=profile)** · **[🚀 See the work](#ai-at-work)** · **[🛡️ How I keep AI honest](#how-i-build-ai-you-can-trust)** · **[✉️ Email me](mailto:robert@cushlabs.ai)**
 
 ## AI at work
 
