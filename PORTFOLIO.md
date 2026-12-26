@@ -6,7 +6,7 @@ portfolio_featured: true
 
 # === CARD DISPLAY ===
 title: "GitHub Profile"
-tagline: "The front page of Robert Cushman's GitHub: live projects, playable games and contact links"
+tagline: "The front page of Robert Cushman's GitHub: AI assistants at work, how they are kept honest, and contact links"
 slug: "rcushmaniii"
 category: "AI Automation"
 tech_stack:
@@ -15,10 +15,10 @@ status: "Production"
 
 # === DETAIL PAGE ===
 problem: "Visitors to a GitHub profile need to see quickly what the work is and try it for themselves."
-solution: "A short profile page where nearly every project links to a live site, led by the CushLabs Games arcade."
+solution: "A short profile page that leads with three live AI products and explains how each one works."
 key_features:
-  - "Invitation to 18 free browser games at games.cushlabs.ai"
-  - "Six live projects, each with a link to its code"
+  - "Three AI products explained: the problem, what it does and how it works"
+  - "Four practices for building AI assistants people can trust"
   - "Background and contact details in one place"
 
 # === LINKS ===
@@ -52,4 +52,4 @@ health_status:
   db_backup: "-"
 ---
 
-This repository holds the README shown on Robert Cushman's GitHub profile, plus the game covers it displays.
+This repository holds the README shown on Robert Cushman's GitHub profile, plus the pictures it displays and the script that builds its banner.

@@ -1,120 +1,124 @@
-<a href="https://games.cushlabs.ai"><img src="assets/banner.svg" width="100%" alt="Robert Cushman, CushLabs AI Services. AI assistants, web apps and an arcade you can play."></a>
+<a href="https://cushlabs.ai/?utm_source=github&utm_medium=profile"><img src="assets/banner.svg" width="100%" alt="Robert Cushman, CushLabs AI Services. An example chat: the assistant answers a question about opening hours from approved facts, then passes a question it can't answer to a person."></a>
 
-I'm Robert. I build things people can use, and most of them are one click away. What are you here for?
+I build AI assistants that answer calls and messages for small businesses, in English and Spanish, and I keep them running. Before CushLabs, I led 100+ technology projects as a Senior IT Manager at Praxair (now Linde), a Fortune 300 company with 26,000 employees in 42 countries.
 
-**[🕹️ Play a game](#play-something)** · **[🚀 See my work](#try-the-work)** · **[🧰 Take something useful](#take-something-useful)** · **[🤖 See how I build with AI](#four-ideas-worth-stealing)** · **[💬 Talk to me](#say-hello)**
+**[🎙️ Talk to my AI voice agent](https://voice.cushlabs.ai/?utm_source=github&utm_medium=profile)** · **[🚀 See the work](#ai-at-work)** · **[🛡️ How I keep AI honest](#how-i-build-ai-you-can-trust)** · **[✉️ Email me](mailto:info@cushlabs.ai)**
 
-## Play something
+## AI at work
 
-There are 18 free games at **[games.cushlabs.ai](https://games.cushlabs.ai)**. No download, no account. Click one and you're in.
+### AI Voice Agent
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://games.cushlabs.ai/leap-trail/"><img src="assets/games/leap-trail.webp" width="100%" alt="Leap Trail gameplay: a ghost hunter running across city rooftops"></a><br><b><a href="https://games.cushlabs.ai/leap-trail/">Leap Trail</a></b><br>Run, double-jump and zap ghosts on the way to the flag.</td>
-    <td width="50%" valign="top"><a href="https://games.cushlabs.ai/tank-duel/"><img src="assets/games/tank-duel.webp" width="100%" alt="Tank Duel gameplay: two tanks trading shots in the desert"></a><br><b><a href="https://games.cushlabs.ai/tank-duel/">Tank Duel</a></b><br>Bank your shots off the walls. First to three wins.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://games.cushlabs.ai/star-swoop/"><img src="assets/games/star-swoop.webp" width="100%" alt="Star Swoop gameplay: a winged unicorn under a rainbow facing storm clouds"></a><br><b><a href="https://games.cushlabs.ai/star-swoop/">Star Swoop</a></b><br>Fly a unicorn. Cheer up the grumpy storm clouds.</td>
-    <td width="50%" valign="top"><a href="https://games.cushlabs.ai/nebula-guard/"><img src="assets/games/nebula-guard.webp" width="100%" alt="Nebula Guard gameplay: rows of aliens marching toward a small ship"></a><br><b><a href="https://games.cushlabs.ai/nebula-guard/">Nebula Guard</a></b><br>Clear each wave before it reaches the ground.</td>
-  </tr>
-</table>
+<a href="https://voice.cushlabs.ai/?utm_source=github&utm_medium=profile"><img src="assets/projects/voice.webp" align="right" width="400" alt="CushLabs Voice home page with a microphone button"></a>
 
-### 🧟 Today's challenge: get your initials on the board
+**The problem:** when nobody picks up, the caller tries the next business on the list.
 
-<a href="https://games.cushlabs.ai/barricade/"><img src="assets/games/zombie-barricade.webp" align="right" width="340" alt="Zombie Barricade"></a>
+**What it does:** holds a spoken conversation, works out what the caller needs and books appointments.
 
-In **[Zombie Barricade](https://games.cushlabs.ai/barricade/)**, everyone in the world faces the same horde each day. Pick **Today's horde**, hold the road, and put your three letters on the daily top 10. It resets at midnight in Guadalajara.
+**How it works:** Claude runs most of the conversations. When a caller wants a time, the agent checks Google Calendar for open slots before it offers one. The transcript and a summary are saved after the call.
 
-**Got a friend somewhere else?** Every arcade game plays online. Open a room and send them the four-letter code.
-
-**Learning a language?** Seven of the games teach [Spanish](https://games.cushlabs.ai/learn/) or [English](https://games.cushlabs.ai/learn-english/), with audio.
+**[Talk to Clara](https://voice.cushlabs.ai/?utm_source=github&utm_medium=profile)** · [Code](https://github.com/RCushmaniii/cushlabs-ai-voice-agent)
 
 <br clear="both">
 
-## Try the work
+### CushLabs assistant for Facebook Messenger
 
-These are live. Click a picture to open one.
+<a href="https://cushlabs.ai/?utm_source=github&utm_medium=profile"><img src="assets/projects/cushlabs.webp" align="right" width="400" alt="CushLabs home page"></a>
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="https://cushlabs.ai"><img src="assets/projects/cushlabs.webp" width="100%" alt="CushLabs home page"></a><br><b>CushLabs</b><br>An AI assistant that answers a small business's customers in English and Spanish. I build it and keep it running.<br><a href="https://cushlabs.ai">Open</a> · <a href="https://github.com/RCushmaniii/cushlabs">Website code</a></td>
-    <td width="50%" valign="top"><a href="https://voice.cushlabs.ai"><img src="assets/projects/voice.webp" width="100%" alt="CushLabs Voice home page"></a><br><b>AI Voice Agent</b><br>Answers the phone, qualifies the caller and books the appointment. Click the microphone to talk with Clara.<br><a href="https://voice.cushlabs.ai">Open</a> · <a href="https://github.com/RCushmaniii/cushlabs-ai-voice-agent">Code</a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://biojalisco.cushlabs.ai"><img src="assets/projects/biojalisco.webp" width="100%" alt="BioJalisco home page"></a><br><b>BioJalisco</b><br>Identifies wild animals from a photo and checks the answer against scientific databases. Built for biologists in Jalisco; the gallery is open to everyone.<br><a href="https://biojalisco.cushlabs.ai">Open</a> · <a href="https://github.com/RCushmaniii/biojalisco-species-id">Code</a></td>
-    <td width="50%" valign="top"><a href="https://getexpatdrive.com"><img src="assets/projects/expatdrive.webp" width="100%" alt="ExpatDrive home page"></a><br><b>ExpatDrive</b><br>Moving to Jalisco? Practice all 103 official driver's license questions, with English beside the Spanish.<br><a href="https://getexpatdrive.com">Open</a> · <a href="https://github.com/RCushmaniii/expat-driver-license-prep">Code</a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://resume.cushlabs.ai"><img src="assets/projects/resume.webp" width="100%" alt="AI Resume Tailor home page"></a><br><b>AI Resume Tailor</b><br>Compares your resume with a job posting and shows what to fix first. Your first three analyses are free.<br><a href="https://resume.cushlabs.ai">Open</a> · <a href="https://github.com/RCushmaniii/ai-resume-tailor">Code</a></td>
-    <td width="50%" valign="top"><a href="https://www.nyenglishteacher.com/en/"><img src="assets/projects/nyet.webp" width="100%" alt="New York English Teacher home page"></a><br><b>New York English Teacher</b><br>The site behind my other job: coaching executives in Mexico who lead meetings in English.<br><a href="https://www.nyenglishteacher.com/en/">Open</a> · <a href="https://github.com/RCushmaniii/ny-eng">Code</a></td>
-  </tr>
-</table>
+**The problem:** customers ask about prices and hours at 10 p.m., when the owner is at home.
+
+**What it does:** answers in English or Spanish, day and night, and alerts the owner on WhatsApp when a customer asks for a person.
+
+**How it works:** one system serves several businesses and keeps each one's information separate. Simple greetings go to a small, fast model. Real questions go to a stronger one, along with that business's approved information.
+
+**[See it at cushlabs.ai](https://cushlabs.ai/?utm_source=github&utm_medium=profile)** · [Website code](https://github.com/RCushmaniii/cushlabs)
+
+<br clear="both">
+
+### BioJalisco
+
+<a href="https://biojalisco.cushlabs.ai"><img src="assets/projects/biojalisco.webp" align="right" width="400" alt="BioJalisco home page"></a>
+
+**The problem:** an AI looking only at a photo can mistake a Mexican snake for a European one.
+
+**What it does:** identifies wild animals from photos, for a conservation biology team in Jalisco.
+
+**How it works:** before the AI sees the photo, the app looks up which species people have recorded nearby. Afterward it looks the answer up in two scientific databases, GBIF and Mexico's CONABIO. A person approves each record before it appears in the public gallery.
+
+**[Browse the gallery](https://biojalisco.cushlabs.ai/observations)** · [Code](https://github.com/RCushmaniii/biojalisco-species-id)
+
+<br clear="both">
+
+**Also live**
+
+- **[AI Resume Tailor](https://resume.cushlabs.ai)** compares your resume with a job posting and shows what to fix first. [Code](https://github.com/RCushmaniii/ai-resume-tailor)
+- **[ExpatDrive](https://getexpatdrive.com)** helps English speakers practice all 103 official questions for the Jalisco driver's license. [Code](https://github.com/RCushmaniii/expat-driver-license-prep)
+- **[New York English Teacher](https://www.nyenglishteacher.com/en/)** is the site for my other business, coaching executives in Mexico. [Code](https://github.com/RCushmaniii/ny-eng)
+
+## How I build AI you can trust
+
+AI models make mistakes, and they sound sure of themselves when they do. These are four things I do about it.
+
+<details open>
+<summary><b>1. Keep facts out of the AI's hands</b></summary>
+<br>
+
+Prices, hours and addresses live in a structured record, not in a pile of documents the AI has to search. The assistant gets them word for word and is told they outrank anything else it finds. When the owner changes a price, the next reply uses it.
+
+</details>
+
+<details>
+<summary><b>2. Make "I don't know" a good answer</b></summary>
+<br>
+
+If something isn't in the approved information, the assistant is told to say so and offer a person. When a customer sends a photo of an item, it's also told not to promise to check the stock, because it can't, and the customer would be left waiting.
+
+</details>
+
+<details>
+<summary><b>3. Try to break it before customers do</b></summary>
+<br>
+
+Before a new business goes live, the assistant faces scripted hostile, confusing and off-topic messages in both languages. The test checks what it decided: whether it answered, called a person, or gave away its own instructions. Then someone tries it by hand on the real page.
+
+</details>
+
+<details>
+<summary><b>4. Test the path a real message takes</b></summary>
+<br>
+
+I learned this one the hard way. Every piece of a change passed its own test, and the customer still got the wrong reply, because the real message took a route the tests never used. Now tests start where a customer's message starts.
+
+</details>
+
+## Where I come from
+
+At Praxair I went from senior developer to Senior IT Manager. The job taught me to care about what happens after launch: who answers when something breaks, and whether the next person can understand the code. I build AI the same way.
+
+**What I work with:** Claude, OpenAI, Vapi, TypeScript, React, Next.js, Astro, Node.js, Python, PostgreSQL, Cloudflare and Vercel.
 
 ## Take something useful
-
-**If you're planning something**
 
 - **[AI Idea Validator](https://ai-idea-validator.netlify.app)** asks 23 questions about your business idea, then points out where your answers contradict each other.
 - **[Freelance Income Planner](https://freelance-income-planner.vercel.app)** shows what a rate change, a sick week or a tax bill does to your take-home pay.
 - **[Operations Decision Tools](https://ai-build-vs-outsource.vercel.app)** helps you decide whether to build a logistics operation or outsource it.
+- **[Next.js + Supabase Auth starter](https://github.com/RCushmaniii/nextjs-supabase-auth-starter)** comes with magic-link sign-in and database access rules. MIT licensed.
+- **[React + Vite + Tailwind starter](https://github.com/RCushmaniii/react-vite-tailwind-base)** comes with React 19, charts and a working booking demo. MIT licensed.
 
-**If you're writing code**
+## After hours
 
-Both starters are MIT licensed, so use them for anything.
+I also make browser games by directing an AI coding agent. There are 18, all free, with nothing to install.
 
-| Starter | What's already done | |
-| --- | --- | --- |
-| **[Next.js + Supabase Auth](https://github.com/RCushmaniii/nextjs-supabase-auth-starter)** | Magic-link sign-in, session refresh and database access rules | [Use this template](https://github.com/RCushmaniii/nextjs-supabase-auth-starter/generate) |
-| **[React + Vite + Tailwind](https://github.com/RCushmaniii/react-vite-tailwind-base)** | React 19, ShadCN components, charts and a working booking demo | [Use this template](https://github.com/RCushmaniii/react-vite-tailwind-base/generate) |
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://games.cushlabs.ai/leap-trail/"><img src="assets/games/leap-trail.webp" width="100%" alt="Leap Trail gameplay: a ghost hunter running across city rooftops"></a><br><b><a href="https://games.cushlabs.ai/leap-trail/">Leap Trail</a></b></td>
+    <td width="50%" valign="top"><a href="https://games.cushlabs.ai/nebula-guard/"><img src="assets/games/nebula-guard.webp" width="100%" alt="Nebula Guard gameplay: rows of aliens marching toward a small ship"></a><br><b><a href="https://games.cushlabs.ai/nebula-guard/">Nebula Guard</a></b></td>
+  </tr>
+</table>
 
-## Four ideas worth stealing
-
-I built the arcade by directing an AI coding agent. These are the decisions I'd make again on any project.
-
-<details>
-<summary><b>1. Let the computer test your game, and make it play badly</b></summary>
-<br>
-
-A test player with perfect aim missed two bugs in Table Tennis. A deliberately sloppy one, late and off to one side, found both. Now the games have automatic players at different skill levels, and we measure before and after changing the balance. The same goes for any app: test it as someone tired and in a hurry.
-
-</details>
-
-<details>
-<summary><b>2. Online play can be simple</b></summary>
-<br>
-
-One player's browser runs the whole game. The other sends button presses and draws the picture it gets back, about 50 times a second. The server only passes messages between the two. It never needs to understand the game, so a new game doesn't need new server logic.
-
-</details>
-
-<details>
-<summary><b>3. Separate the rules from the look</b></summary>
-<br>
-
-A theme can change the art, colors, sounds and words, but not how the game plays. So a ghost hunt and a dinosaur run can share one set of rules, and one round of balancing covers both. A few games break this rule, always on purpose.
-
-</details>
-
-<details>
-<summary><b>4. Design for the phone call</b></summary>
-<br>
-
-Room codes never contain I, O, 0 or 1. Somebody is going to read that code aloud to a grandparent, and those four cause arguments.
-
-</details>
-
-The full story, including who did what: **[How this arcade was built](https://games.cushlabs.ai/how-it-was-built/)**.
-
-## Where I come from
-
-Before CushLabs I worked at Praxair, now Linde, a Fortune 300 company. I started there as a senior developer and became Senior IT Manager, leading 100+ global technology projects for 26,000 employees in 42 countries.
-
-That job taught me to care about what happens after launch: who answers when something breaks, and whether the next person can understand the code.
-
-**What I work with:** TypeScript, React, Next.js, Astro, Node.js, Python, PostgreSQL, Cloudflare, Vercel, Claude and OpenAI.
+**[Play all 18](https://games.cushlabs.ai)** · [Try today's zombie horde](https://games.cushlabs.ai/barricade/) and get on the daily top 10 · [How the arcade was built](https://games.cushlabs.ai/how-it-was-built/)
 
 ## Say hello
 
-Have a project in mind, or a high score to brag about? Write to me at **[info@cushlabs.ai](mailto:info@cushlabs.ai)**.
+Tell me what your customers keep asking, or which calls you miss. I'll tell you honestly whether AI can help.
 
-[cushlabs.ai](https://cushlabs.ai) · [LinkedIn](https://www.linkedin.com/in/robert-cushman3/) · [games.cushlabs.ai](https://games.cushlabs.ai)
+**[info@cushlabs.ai](mailto:info@cushlabs.ai)** · [cushlabs.ai](https://cushlabs.ai/?utm_source=github&utm_medium=profile) · [LinkedIn](https://www.linkedin.com/in/robert-cushman3/)
