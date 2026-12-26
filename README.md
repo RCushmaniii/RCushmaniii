@@ -30,7 +30,7 @@ I build AI assistants that answer calls and messages for small businesses, in En
 
 **How it works:** one system serves several businesses and keeps each one's information separate. Simple greetings go to a small, fast model. Real questions go to a stronger one, along with that business's approved information.
 
-**[See it at cushlabs.ai](https://cushlabs.ai/?utm_source=github&utm_medium=profile)** · [Website code](https://github.com/RCushmaniii/cushlabs)
+**[See it at cushlabs.ai](https://cushlabs.ai/?utm_source=github&utm_medium=profile)**
 
 <br clear="both">
 
